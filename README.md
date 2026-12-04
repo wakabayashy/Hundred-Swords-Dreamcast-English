@@ -2,7 +2,7 @@
 
 An English localization port for **Hundred Swords** on the **Sega Dreamcast**, based on the existing **official English PC translation**.
 
-> **Current status: Porting, adaptation and editing in progress.**
+> **Current status: Official PC English localization port — private Beta testing in progress.**
 
 ## About the Project
 
@@ -19,7 +19,8 @@ The original English text is being transferred and adapted for use with the Drea
 - **Target platform:** Sega Dreamcast
 - **Localization source:** Official PC English translation
 - **Current work:** Translation porting, Dreamcast adaptation and editing
-- **Current status:** In progress
+- **Current status:** Private Beta testing in progress
+- **Private Beta:** In progress
 - **Public Beta:** Not available
 - **Public release:** Not announced
 
@@ -27,9 +28,9 @@ The project is still in development. The port has not yet reached a public testi
 
 ## Testing and Release
 
-No public patch or Beta build is currently available.
+Private Beta testing is underway. No public patch or final release is available yet.
 
-The Dreamcast adaptation still requires further technical work and validation before it can be offered for testing. In-game validation in Flycast has not yet been completed.
+Testers are validating the English Dreamcast port. Further text, font, interface and technical corrections may still be necessary before any public release.
 
 Further information about testing and release availability will be posted here when confirmed.
 
