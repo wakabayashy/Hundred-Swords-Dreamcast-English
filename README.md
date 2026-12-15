@@ -37,7 +37,7 @@ Further information about testing and release availability will be posted here w
 ## Project Links
 
 - **GitHub profile:** https://github.com/wakabayashy
-- **Discord:** https://discord.gg/qf33SZmpn
+- **Discord:** https://discord.gg/BF7cZzXt3U
 
 ## Credits
 
